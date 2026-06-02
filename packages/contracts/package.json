@@ -23,7 +23,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@midnight-ntwrk/midnight-js-types": "4.0.4"
+    "@midnight-ntwrk/midnight-js-types": "4.1.1"
   },
   "devDependencies": {
     "typescript": "^5.7.2",
